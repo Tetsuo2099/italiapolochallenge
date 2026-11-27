@@ -7,6 +7,9 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" hreflang="it" href="https://italiapolochallenge.it/piazzadisiena-2019.html">
+<link rel="alternate" hreflang="en" href="https://italiapolochallenge.it/en/piazzadisiena-2019.html">
+<link rel="alternate" hreflang="x-default" href="https://italiapolochallenge.it/piazzadisiena-2019.html">
 <meta name="theme-color" content="#131B33">
 <meta name="description" content="Italia Polo Challenge – Molinari Cup, Piazza di Siena 2019: classifica, risultati e squadre del primo torneo di polo al Galoppatoio di Villa Borghese.">
 <meta property="og:title" content="Piazza di Siena 2019 — Italia Polo Challenge">
@@ -206,7 +209,7 @@
     .btn-ghost { margin: 12px 0 0; }
   }
 </style>
-<link rel="stylesheet" href="anim.css?v=3">
+<link rel="stylesheet" href="anim.css?v=4">
 </head>
 <body>
 
@@ -217,6 +220,7 @@
     <li><a href="circuito.html" class="active">Circuito</a></li>
     <li><a href="chi-siamo.html">Chi Siamo</a></li>
     <li><a href="contatti.html">Contatti</a></li>
+    <li class="nav-lang"><a href="en/piazzadisiena-2019.html" hreflang="en" lang="en">EN</a></li>
   </ul>
   <button class="nav-hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
 </header>
@@ -226,6 +230,7 @@
   <a href="circuito.html">Circuito</a>
   <a href="chi-siamo.html">Chi Siamo</a>
   <a href="contatti.html">Contatti</a>
+  <div class="nav-overlay-lang"><a href="piazzadisiena-2019.html" lang="it" aria-current="true">IT</a><a href="en/piazzadisiena-2019.html" hreflang="en" lang="en">EN</a></div>
 </div>
 
 <section class="ed-hero noimg">
@@ -394,7 +399,7 @@
     let cur = 1;
     for (let i = 1; i <= N; i++) {
       const b = document.createElement('button'); b.setAttribute('aria-label', 'Apri foto ' + i);
-      b.innerHTML = '<img src="' + src(i) + '" alt="Fieracavalli 2026, foto ' + i + '" loading="lazy">';
+      b.innerHTML = '<img src="' + src(i) + '" alt="Piazza di Siena 2019, foto ' + i + '" loading="lazy">';
       b.addEventListener('click', () => show(i)); g.appendChild(b);
     }
     const show = (i) => { cur = (i + N - 1) % N + 1; im.src = src(cur); ct.textContent = cur + ' / ' + N; lb.classList.add('open'); document.body.style.overflow = 'hidden'; };

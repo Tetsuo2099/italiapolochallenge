@@ -113,3 +113,14 @@
   .marquee-track { gap: 40px; padding-right: 40px; animation-duration: 50s; }
   .brand img { height: 44px; }
 }
+
+/* ---------- Lingua IT / EN ---------- */
+.nav-lang { position: relative; }
+.nav-lang::before { content: ''; position: absolute; left: -20px; top: 1px; bottom: 5px; width: 1px; background: rgba(255,255,255,0.3); }
+.nav-overlay .nav-overlay-lang { display: flex; gap: 28px; margin-top: 36px; }
+.nav-overlay .nav-overlay-lang a {
+  width: auto; padding: 0 0 4px; border: 0; border-bottom: 1px solid transparent;
+  font-family: var(--font-body, 'Montserrat'), sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.2em;
+  color: rgba(246,247,245,0.55);
+}
+.nav-overlay .nav-overlay-lang a[aria-current] { color: #F6F7F5; border-bottom-color: currentColor; }
